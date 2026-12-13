@@ -26,7 +26,7 @@ function HomepageHeader() {
           </Link>
           <Link
             className="button button--info button--lg"
-            to="/docs/intro" style={{marginLeft: '10px'}}>
+            to="/docs/ourcraft/intro" style={{marginLeft: '10px'}}>
             了解更多
           </Link>
         </div>
@@ -39,7 +39,7 @@ export default function Home() {
   const {siteConfig} = useDocusaurusContext();
   return (
     <Layout
-      title={`Hello from ${siteConfig.title}`}
+      title={siteConfig.title}
       description="K2Lin Teams 项目文档中心，提供 OurCraft Minecraft 服务器等项目的详细指引和信息。">
       <HomepageHeader />
       <main>
